@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alisha Gogna | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:#14243a;
+  --blue:#314e70;
+  --cream:#f7f6f2;
+  --white:#ffffff;
+  --muted:#747d89;
+  --gold:#b69a68;
+}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--navy);line-height:1.7}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;background:white;position:sticky;top:0;z-index:10;box-shadow:0 2px 15px #14243a0c}
+.logo{font-family:'Playfair Display',serif;font-size:25px;font-weight:700}
+nav a{color:var(--navy);text-decoration:none;margin-left:24px;font-size:13px;font-weight:600}
+nav a:hover{color:var(--gold)}
+.hero{min-height:570px;background:var(--navy);color:white;padding:110px 10%;display:flex;align-items:center;justify-content:space-between;gap:50px}
+.hero-text{max-width:650px}
+.eyebrow{color:#d1b98d;letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:700}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(45px,7vw,76px);line-height:1.12;margin:22px 0}
+.hero h1 span{color:#d1b98d}
+.hero p{color:#d1d8e0;max-width:550px;font-size:16px}
+.hero-buttons{display:flex;gap:15px;margin-top:32px;flex-wrap:wrap}
+.btn{padding:13px 23px;text-decoration:none;border-radius:4px;font-size:13px;font-weight:700}
+.primary{background:#d1b98d;color:var(--navy)}
+.secondary{border:1px solid #ffffff80;color:white}
+.initials{width:210px;height:210px;border:1px solid #d1b98d;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:65px;color:#d1b98d;flex-shrink:0}
+section{padding:85px 10%}
+.section-tag{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:700;text-transform:uppercase}
+h2{font-family:'Playfair Display',serif;font-size:38px;margin:10px 0 35px}
+.about-text{max-width:800px;color:#566273;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:white;padding:28px;border:1px solid #e9e6df;border-radius:7px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 30px #14243a0c}
+.card h3{font-size:18px;margin:9px 0;color:var(--navy)}
+.card p{font-size:14px;color:var(--muted)}
+.date{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:1px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{background:white;padding:12px 20px;border-radius:4px;font-size:14px;border:1px solid #e9e6df}
+.dark{background:var(--navy);color:white}
+.dark h2{color:white}
+.dark .card{background:#20344c;border-color:#34465b}
+.dark .card h3{color:white}
+.dark .card p{color:#c1cbd6}
+.dark .date{color:#d1b98d}
+.achievement{border-left:3px solid var(--gold)}
+.contact-box{background:white;padding:35px;border-radius:7px;max-width:700px}
+.contact-box a{color:var(--blue);font-weight:600}
+footer{text-align:center;padding:28px;background:#101d2e;color:#c5ccd5;font-size:12px}
+@media(max-width:700px){
+ nav{padding:16px 5%;flex-wrap:wrap;gap:12px}
+ nav div:last-child{display:flex;flex-wrap:wrap;gap:10px}
+ nav a{margin:0;font-size:11px}
+ .hero{padding:75px 7%;flex-direction:column-reverse;align-items:flex-start}
+ .initials{width:125px;height:125px;font-size:42px}
+ section{padding:65px 7%}
+ .grid{grid-template-columns:1fr}
+ h2{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AG.</div>
+  <div>
+    <a href="#about">ABOUT</a>
+    <a href="#education">EDUCATION</a>
+    <a href="#skills">SKILLS</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <div class="eyebrow">MBA STUDENT · FINANCIAL MARKETS</div>
+    <h1>Hello, I'm<br><span>Alisha Gogna.</span></h1>
+    <p>A management student with an interest in finance, business, creativity and continuous learning. Exploring ideas, building skills and shaping my professional journey.</p>
+    <div class="hero-buttons">
+      <a href="#about" class="btn primary">EXPLORE MY PORTFOLIO</a>
+      <a href="#contact" class="btn secondary">GET IN TOUCH</a>
+    </div>
+  </div>
+  <div class="initials">AG</div>
+</header>
+
+<section id="about">
+  <div class="section-tag">01 / ABOUT ME</div>
+  <h2>A little about me</h2>
+  <p class="about-text">
+    I am an MBA student at Lovely Professional University, specialising in Financial Markets. With an academic background in Business Administration, I am interested in understanding how businesses operate, how financial markets function and how strategic decisions create value.
+    <br><br>
+    I believe in learning through practical experiences, academic projects and continuous skill development. My goal is to grow into a well-rounded professional with a strong understanding of management and business.
+  </p>
+</section>
+
+<section id="education" style="background:#eeece6">
+  <div class="section-tag">02 / EDUCATION</div>
+  <h2>Academic Journey</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="date">2026 – PRESENT</div>
+      <h3>Master of Business Administration</h3>
+      <p>Lovely Professional University</p>
+      <p>Major: Finance | Specialisation: Financial Markets</p>
+    </div>
+    <div class="card">
+      <div class="date">2023 – 2026</div>
+      <h3>Bachelor of Business Administration</h3>
+      <p>Apeejay College of Fine Arts, Jalandhar</p>
+      <p>Graduation in Business Administration</p>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="section-tag">03 / ACHIEVEMENTS</div>
+  <h2>Milestones & Recognition</h2>
+  <div class="grid">
+    <div class="card achievement">
+      <div class="date">ACADEMIC ACHIEVEMENT</div>
+      <h3>Highest SGPA – Semester III</h3>
+      <p>Achieved the highest SGPA in Semester III of university examinations.</p>
+    </div>
+    <div class="card achievement">
+      <div class="date">CONTINUOUS LEARNING</div>
+      <h3>Professional Development</h3>
+      <p>Actively pursuing additional learning opportunities and professional development courses.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:#eeece6">
+  <div class="section-tag">04 / SKILLS</div>
+  <h2>My Skills & Interests</h2>
+  <div class="skills">
+    <span class="skill">Business Management</span>
+    <span class="skill">Financial Markets</span>
+    <span class="skill">Financial Analysis</span>
+    <span class="skill">Marketing Fundamentals</span>
+    <span class="skill">Communication</span>
+    <span class="skill">Research</span>
+    <span class="skill">Creative Thinking</span>
+    <span class="skill">Problem Solving</span>
+    <span class="skill">Microsoft Office</span>
+  </div>
+</section>
+
+<section id="projects" class="dark">
+  <div class="section-tag">05 / WORK & PROJECTS</div>
+  <h2>Projects & Experiences</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="date">ACADEMIC PROJECT</div>
+      <h3>Business & Management Projects</h3>
+      <p>Academic assignments and projects exploring business concepts, management practices and practical applications.</p>
+    </div>
+    <div class="card">
+      <div class="date">CREATIVE WORK</div>
+      <h3>Creative & Entrepreneurial Ideas</h3>
+      <p>Exploring creativity, product ideas, branding and entrepreneurial opportunities through practical activities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="section-tag">06 / CERTIFICATIONS</div>
+  <h2>Courses & Certifications</h2>
+  <div class="card">
+    <h3>Professional Learning & Development</h3>
+    <p>Additional courses and certifications will be showcased here as they are completed.</p>
+  </div>
+</section>
+
+<section id="contact" style="background:#eeece6">
+  <div class="section-tag">07 / CONTACT</div>
+  <h2>Let's Connect</h2>
+  <div class="contact-box">
+    <p>Thank you for visiting my portfolio. I am always open to learning, collaboration and meaningful professional connections.</p>
+    <p style="margin-top:20px">LinkedIn: <a href="https://www.linkedin.com/" target="_blank">Visit my LinkedIn</a></p>
+    <p style="margin-top:8px">Email: Add your professional email here</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Alisha Gogna · Personal Academic & Professional Portfolio
+</footer>
+
+</body>
+</html>
